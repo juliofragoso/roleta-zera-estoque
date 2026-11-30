@@ -1,0 +1,12 @@
+{
+  "name": "Roleta de Boosters",
+  "short_name": "Roleta de Boosters",
+  "id": "com.brado.explosion.roletapkm",
+  "description": "Roleta de Boosters para o evento",
+  "orientation": "any",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
